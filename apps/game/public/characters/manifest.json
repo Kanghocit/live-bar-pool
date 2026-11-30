@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "skins": [
+    {
+      "id": "a",
+      "frames": 10,
+      "w": 240,
+      "h": 240,
+      "fps": 10,
+      "prefix": "/characters/a"
+    },
+    {
+      "id": "b",
+      "frames": 12,
+      "w": 256,
+      "h": 208,
+      "fps": 10,
+      "prefix": "/characters/b"
+    },
+    {
+      "id": "c",
+      "frames": 8,
+      "w": 256,
+      "h": 256,
+      "fps": 10,
+      "prefix": "/characters/c"
+    },
+    {
+      "id": "d",
+      "frames": 16,
+      "w": 177,
+      "h": 177,
+      "fps": 10,
+      "prefix": "/characters/d"
+    },
+    {
+      "id": "e",
+      "frames": 8,
+      "w": 240,
+      "h": 240,
+      "fps": 10,
+      "prefix": "/characters/e"
+    },
+    {
+      "id": "g",
+      "frames": 15,
+      "w": 256,
+      "h": 255,
+      "fps": 10,
+      "prefix": "/characters/g"
+    },
+    {
+      "id": "h",
+      "frames": 9,
+      "w": 256,
+      "h": 218,
+      "fps": 10,
+      "prefix": "/characters/h"
+    },
+    {
+      "id": "hanhan_video_dance",
+      "frames": 40,
+      "w": 256,
+      "h": 372,
+      "fps": 12,
+      "prefix": "/characters/hanhan_video_dance"
+    },
+    {
+      "id": "j",
+      "frames": 14,
+      "w": 240,
+      "h": 240,
+      "fps": 10,
+      "prefix": "/characters/j"
+    },
+    {
+      "id": "k",
+      "frames": 9,
+      "w": 256,
+      "h": 256,
+      "fps": 10,
+      "prefix": "/characters/k"
+    },
+    {
+      "id": "mushroom_dance_01",
+      "frames": 14,
+      "w": 240,
+      "h": 240,
+      "fps": 12,
+      "prefix": "/characters/mushroom_dance_01"
+    },
+    {
+      "id": "mushroom_dance_15",
+      "frames": 11,
+      "w": 240,
+      "h": 240,
+      "fps": 12,
+      "prefix": "/characters/mushroom_dance_15"
+    },
+    {
+      "id": "mushroom_magic_02",
+      "frames": 16,
+      "w": 240,
+      "h": 240,
+      "fps": 10,
+      "prefix": "/characters/mushroom_magic_02"
+    }
+  ],
+  "viewerSkins": "meme"
+}

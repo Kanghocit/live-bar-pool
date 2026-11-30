@@ -1,0 +1,130 @@
+{
+  "moneyGun": {
+    "enabled": true,
+    "giftThreshold": 10,
+    "duration": 8000,
+    "cooldown": 5000,
+    "maxQueueSize": 8,
+    "particleLimit": 200,
+    "podiumId": "podium-main",
+    "characterId": "char-default"
+  },
+  "djThreshold": 20,
+  "giftTiers": [
+    {
+      "min": 10,
+      "wings": "wings-ice",
+      "title": "TÂN BINH",
+      "color": "#9ffcff",
+      "scale": 1.05
+    },
+    {
+      "min": 20,
+      "wings": "wings-neon",
+      "title": "DÂN CHƠI",
+      "color": "#ff7ad1",
+      "scale": 1.12
+    },
+    {
+      "min": 50,
+      "wings": "wings-fire",
+      "title": "VUA SÀN NHẢY",
+      "color": "#ffb14a",
+      "scale": 1.2
+    },
+    {
+      "min": 100,
+      "wings": "energy-wings-v2",
+      "title": "CHỦ TỊCH",
+      "color": "#ffe27a",
+      "scale": 1.3
+    }
+  ],
+  "showWings": false,
+  "mappings": [
+    {
+      "id": "chat-rest",
+      "enabled": true,
+      "source": "chat",
+      "trigger": "!nam, nam nghi, nam di, nghi ngoi, tam nang, !rest",
+      "match": "contains",
+      "action": "join_rest",
+      "durationMs": 300,
+      "label": "Nằm ghế nghỉ"
+    },
+    {
+      "id": "chat-bar",
+      "enabled": true,
+      "source": "chat",
+      "trigger": "!bar, !san, hey, hello, len san, nhay san, quay len",
+      "match": "contains",
+      "action": "join_bar",
+      "durationMs": 300,
+      "label": "Lên sàn bar"
+    },
+    {
+      "id": "chat-pool",
+      "enabled": true,
+      "source": "chat",
+      "trigger": "boi, !ho, !swim, xuong ho, tam ho",
+      "match": "contains",
+      "action": "join_pool",
+      "durationMs": 300,
+      "label": "Xuống hồ bơi"
+    },
+    {
+      "id": "chat-slide",
+      "enabled": true,
+      "source": "chat",
+      "trigger": "!slide, slide, trượt, truot",
+      "match": "contains",
+      "action": "water_slide",
+      "durationMs": 6000,
+      "label": "Water Slide"
+    },
+    {
+      "id": "chat-dive",
+      "enabled": true,
+      "source": "chat",
+      "trigger": "!dive, dive, nhảy cầu, nhay cau",
+      "match": "contains",
+      "action": "diving",
+      "durationMs": 5000,
+      "label": "Diving"
+    },
+    {
+      "id": "gift-slide",
+      "enabled": true,
+      "source": "gift",
+      "trigger": "rose, hoa hồng, hoa hong",
+      "giftId": "5655",
+      "match": "contains",
+      "action": "water_slide",
+      "durationMs": 6000,
+      "label": "Slide Gift"
+    },
+    {
+      "id": "gift-dive",
+      "enabled": true,
+      "source": "gift",
+      "trigger": "finger heart, trái tim",
+      "giftId": "5487",
+      "match": "contains",
+      "action": "diving",
+      "durationMs": 5000,
+      "label": "Dive Gift"
+    },
+    {
+      "id": "gift-money-gun",
+      "enabled": true,
+      "source": "gift",
+      "trigger": "",
+      "match": "contains",
+      "action": "money_gun",
+      "durationMs": 8000,
+      "label": "Money Gun"
+    }
+  ],
+  "rateLimitPerSecond": 20,
+  "spawnCap": 8
+}

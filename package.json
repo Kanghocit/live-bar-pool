@@ -1,0 +1,30 @@
+{
+  "name": "neon-pool-party",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Neon Pool Party — TikTok Live portrait party game (Babylon.js + Node + React)",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/shared/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @neon/contracts && npm run build -w @neon/tiktok-adapter && npm run build -w @neon/game-server && npm run build -w @neon/game && npm run build -w @neon/dashboard",
+    "live": "npm run build && npm run start:live -w @neon/game-server",
+    "dev": "npm run build -w @neon/contracts && concurrently -n server,game,dash,adapter -c cyan,magenta,green,yellow \"npm run dev -w @neon/game-server\" \"npm run dev -w @neon/game\" \"npm run dev -w @neon/dashboard\" \"npm run dev -w @neon/tiktok-adapter\"",
+    "dev:server": "npm run build -w @neon/contracts && npm run dev -w @neon/game-server",
+    "dev:game": "npm run dev -w @neon/game",
+    "dev:dashboard": "npm run dev -w @neon/dashboard",
+    "dev:adapter": "npm run build -w @neon/contracts && npm run dev -w @neon/tiktok-adapter",
+    "test": "npm run test -w @neon/game-server",
+    "start:server": "npm run start -w @neon/game-server",
+    "start:adapter": "npm run start -w @neon/tiktok-adapter"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

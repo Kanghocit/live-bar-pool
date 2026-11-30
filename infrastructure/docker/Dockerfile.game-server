@@ -1,0 +1,14 @@
+FROM node:20-alpine AS build
+WORKDIR /app
+COPY package.json package-lock.json* ./
+COPY packages/shared/contracts packages/shared/contracts
+COPY services/game-server services/game-server
+RUN npm install --workspace=@neon/contracts --workspace=@neon/game-server
+RUN npm run build -w @neon/contracts && npm run build -w @neon/game-server
+
+FROM node:20-alpine
+WORKDIR /app
+ENV NODE_ENV=production
+COPY --from=build /app /app
+EXPOSE 3100
+CMD ["npm", "run", "start", "-w", "@neon/game-server"]
